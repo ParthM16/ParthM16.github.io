@@ -121,7 +121,7 @@
   <!-- IMPACT TICKER -->
   <section id="impact" aria-label="Impact highlights">
     <div class="impact-inner">
-      <p class="impact-label">Measured impact across 3 companies</p>
+      <p class="impact-label">Measured impact at work and in projects</p>
       <div class="impact-grid">
         <div class="impact-item">
           <span class="impact-number">
@@ -149,9 +149,9 @@
         </div>
         <div class="impact-item">
           <span class="impact-number">
-            &lt;<span class="count-up" data-target="60">0</span><span class="suffix">s</span>
+            &lt;<span class="count-up" data-target="30">0</span><span class="suffix">s</span>
           </span>
-          <span class="impact-desc">SQL query time<br>(down from 45 min)</span>
+          <span class="impact-desc">Text-to-SQL answers<br>in 95% of 87 test runs</span>
         </div>
       </div>
     </div>
@@ -420,12 +420,13 @@
           </a>
         </div>
         <ul class="project-desc">
-          <li>12-node RAG-powered agent (Google Gemini + FAISS)</li>
+          <li>Multi-node RAG agent (Google Gemini, FAISS, Ollama failover)</li>
           <li>Converts natural language into SQL queries with Streamlit charts</li>
-          <li>Pre-LLM guardrail that prevents data integrity errors</li>
-          <li>Learns and self-corrects from SQL mistakes</li>
+          <li>100% SQL execution success and 91% value-level match to gold SQL in a 75-run benchmark</li>
+          <li>12 input guardrails that block unsafe or unclear questions before the LLM</li>
+          <li>Self-corrects SQL errors and saves the fixes as examples for later questions</li>
         </ul>
-        <div class="project-impact">⚡ 45 min to 15 sec data retrieval</div>
+        <div class="project-impact">⚡ Answers in under 30 s in 95% of 87 test runs</div>
       </div>
 
       <!-- Marketing Analytics -->
